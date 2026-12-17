@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brisa Müller del Valle</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/ftopagmia.jpeg" alt="Brisa Müller del Valle" class="foto-perfil" />
+      <h1>Brisa Müller del Valle</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Brisa Müller del Valle es una chica amable, compañera y muy sencible. Ama estar con su familia y sus amigos. Esta trancitando su utimo año de secundaria en la escuela que estuvo desde que esta en el jardín. Tiene 17 años y esta nerviosa por empezar la universidad.
+        </p>
+        <p>
+          Disfruto mucho estar en la escuela, aunque sean sus ultimos días ahí. Gracias a las increibles compañeras y amigos que tiene estos ultimos días son inolvidables. Gracias a ellos esto que se esta por terminar fue hermoso.  
+        </p>
+      </div>
+      <img src="recursos/fotos/foto1.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Wanda - Quevedo </li>
+        <li>Human Nature - Michael Jackson </li>
+        <li>Housewife - Tate mcrae </li>
+        <li>Boulevard of Broken Dreams - Green Day </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Arcane </li>
+        <li>Michael </li>
+        <li>La odisea </li>
+        <li>La niñera </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo')">Ciclo Basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Recuerdo que en esa etapa, conocí a la que desde ese día paso a ser mi mejor amiga, y que hasta el día de hoy, casi 16 años después, sigo conservando y queriendo. </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ftojardin.jpeg" width="300" height="200" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>De esta etapa me llevo muy lindos recuerdos, aprendí que la gente que conoces al terminar un ciclo puede cambiar, pero no quiere decir que no hayan significado mucho para vos en ese momento.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" width="300" height="200" alt="Foto Primaria">
+    </div>
+  </div>
+  
+  <div id="ciclo" class="tab-content">
+    <h3>Etapa: Ciclo Basico</h3>
+    <p>De esta etapa me llevo el recuerdo muy lindo de un grupo de chicos que sin conocerme y llevando tres años juntos pudieron integrarme y tratarme como a todos casi sin conocerme. Hasta el día de hoy sigo sindo amiga de varios.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo.jpg" width="300" height="200" alt="Foto Ciclo">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Que no decir de la secundaría, empezamos odiandola y terminamos extrañandola. De este lugar no solo me llevo recuerdos, me llevo amigos, que por una circustacia u otra la vida decidio juntar. Gracias a ellos puedo decir que esta etapa de mi vida se cierra lo más completa, de risas, de llantos, de apredizajes y de memorias.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secu3.jpg" width="300" height="200" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que si estudio mucho aunque me cueste, y me esfuerzo por entender, todo es más facil, desde pruebas hasta explicarle a un compañero.  </p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Disfruten, nunca dejen de estudiar, peleen por lo que es justo y por ayudar a los demás y ayudense entre ustedes. </p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>A mis compañeros con los que me sentaba y el horario fijo, aunque no me gustara.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Como te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Recivida y en otro país.</p>
+        </div>
+          
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?¿Cumpliste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Estoy muy satifiecha con la eleccion de escuela, cumplio totalmente mis expectativas, tanto en nivel como en contenidos. Si, cuando llegue tenía miedo de que no me fuera bien, pero logre superarlo bastente bien.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Si, desde que empece el primer día sabía que iba a costar, pero con el apoyo de mis papas y amigos la trayectoria fue hermosa y divertida.</p>
+        </div>
+      </div>
+    </section>
+        <section class="momentos">
+            <h2>Mi recorrido</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/recorrido1.jpeg" alt="Foto 1">
+                
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/recorrido2.jpg" alt="Foto 2">
+              </div>
+
+              <div class="slide">
+                <img src="recursos/fotos/recorrido3.jpg" alt="Foto 3">
+              </div>
+
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+    </section>
+        
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

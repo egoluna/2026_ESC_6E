@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucía Monaco</title> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+ 
+  <link rel="stylesheet" href="estilo.css" />
+ 
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Portada.png" alt="Lucía Monaco" class="foto-perfil" />
+      <h1>Lucía Monaco</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Tengo 18 años, soy una persona que estudia mucho, también soy una persona callada la mayor parte del tiempo a menos que esté con amigos o mi familia, por
+           lo general es porque no sé cómo introducirme muchas veces en una conversación. A veces no 
+           tengo mucha paciencia pero no soy del tipo de persona que terminaría explotando o cosas así. <br/>
+          Me gusta muchas veces no hacer nada aunque puede que después me llegue la culpa de que podría haber 
+          hecho algo productivo. La naturaleza en general me interesa aunque me dan miedo las arañas y otros 
+          insectos, me gusta mucho ir a lugares a comer, escuchar música, ver videos y nadar. <br/>
+          No me gusta la gente que grita ni las mentiras. Odio ciertas texturas de la comida o ciertas 
+          palabras en específico, me dan algo de miedo los globos, no me gustas los silencios incómodos,
+           no me gustan las presentaciones orales o tener que hablar en público porque tengo que pensar 
+           muy detenidamente hasta se podría decir que demaciado el qué decir.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia.png" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Falling in Reverse y bandas de multiples géneros como Mindless Self Indulgence</li>
+        <li>Flesh de Simon Curtis</li>
+        <li>Corazón Espinado de Maná con Santana</li>
+        <li>Casi todas las cambiones de Ricardo Arjona en especial Para Que Me Quieras Como Quiero</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Incantation</li>
+        <li>Hannibal (serie 2013)</li>
+        <li>Smallville</li>
+        <li>Los ricos no piden permiso</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+<!---Acordeon de fotos escuela-->
+<h2 style="text-align: center;">Camino a la escuela</h2>
+    <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="recursos/fotos/camino1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="recursos/fotos/camino2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="recursos/fotos/camino3.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo-basico')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo-superior')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Lo más divertido de esta etapa es la imaginación con la que uno vivía las cosas</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin1.jpg" alt="Foto Jardín">
+      <img src="recursos/fotos/jardin2.png" alt="Foto Jardín">
+      <p>En una ocación le pegué a una nena porque me quería dar un beso</p>
+      <img src="recursos/fotos/jardin3.png" alt="Foto Jardín">
+      <img src="recursos/fotos/jardin4.jpg" alt="Foto Jardín">
+      <img src="recursos/fotos/jardin5.png" alt="Foto Jardín">
+      <p>Muchas veces nos dejaban traer peliculas en CD de nuestras casas para ver en días que no se pudiera salir afuera, el tema es que yo llevaba casi siempre alguna pelicula diferente porque me encanta desde chiquita ver películas y me tuvieron que hasta decir que deje de llevar porque sinó nunca hacíamos nada</p>
+      <img src="recursos/fotos/jardin6.png" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Conseguí en esta etapa amigas que hasta el día de hoy perduran</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria1.png" alt="Foto Primaria">      
+      <img src="recursos/fotos/primaria5.png" alt="Foto Primaria">
+      <img src="recursos/fotos/primaria6.jpg" alt="Foto Primaria">
+      <p>Había un aula que pensabamos que estaba enbrujada con el espíritu de la hermana fallecida de una compañera</p>
+      <img src="recursos/fotos/primaria7.jpg" alt="Foto Primaria">
+      <img src="recursos/fotos/primaria4.png" alt="Foto Primaria">
+      <img src="recursos/fotos/primaria2.png" alt="Foto Primaria">
+      <img src="recursos/fotos/primaria3.png" alt="Foto Primaria">
+      <p>Con mis amigas hablabamos de gacha life en los recreos</p>
+
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo basico -->
+  <div id="ciclo-basico" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <p>No me fue una etapa muy buena esta</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo2.jpg" alt="Foto Secundaria">
+      <img src="recursos/fotos/ciclo1.png" alt="Foto Secundaria">
+      <p>Horas libres en la ludoteca jugando al Crisis o al Poker</p>
+      <img src="recursos/fotos/ciclo4.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/ciclo3.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/ciclo6.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/ciclo5.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/ciclo7.png" alt="Foto Secundaria">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo basico 
+  Entregar:  
+  -->
+  <div id="ciclo-superior" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>La informática son los amigos que hicimos en el camino xd</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/superior1.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior5.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior2.png" alt="Foto Secundaria">
+      <p>Mucho tiempo en la biblioteca</p>
+      <img src="recursos/fotos/superior7.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior4.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior3.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior6.png" alt="Foto Secundaria">
+      <p>Recuerdo cuando el de matemática nos interceptó en el pasillo, nos dió los recuperatorios para después sacarnoslos</p>
+      <img src="recursos/fotos/superior8.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior9.png" alt="Foto Secundaria">
+      <img src="recursos/fotos/superior10.png" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+<h2 id="caminoH">El Curso</h2>
+    <div class="lookbook-track">
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso2.png"  loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso3.png"  loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso1.png"  loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso4.png"  loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso5.png"  loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso6.png" loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso7.png" loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso8.png"  loading="lazy">
+        
+      </div>
+      <div class="lookbook-card">
+        <img src="recursos/fotos/curso9.png"  loading="lazy">
+        
+      </div>
+    </div>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que con esfuerzo podés hasta lograr más que los que simplemente quieren que las cosas se den por si solas</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Si, no hubiera elegido otra porque pienso que este fue el lugar donde encontré gente más parecida a mí</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que intenten llevarse bien como curso y no dividirse tan marcadamente en subgrupos porque al ser esta la última etapa de la secundaria, van a tener que pasar por muchas cosas importantes juntos y si no se llevan bien es un plomaso</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vitudes y qué debilidades le encontras al grupo?</button>
+        <div class="acordeon-contenido">
+          <p>De virtudes pienso que somos un curso muy tranquilo a diferencia de los demás.
+            Y de debilidades que estamos muy divididos como grupo, y que hay gente muy hipócrita y poco considerada</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años (2036)?</button>
+        <div class="acordeon-contenido">
+          <p>Ojalá que ya habiendo terminado una carrera universitaria y teniendo un trabajo estable para poder ser más independiente pero sin dejar las cosas que también disfruto hacer</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar convivir todos los días con ciertas personas, la cantina, la biblioteca, ir antes por los días que entrabamos más tarde y el almuerzo antes de ir a educación física</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

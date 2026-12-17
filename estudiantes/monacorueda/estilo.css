@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Irish+Grover&family=Luckiest+Guy&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Felipa&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+SA+Hand:wght@400..700&display=swap');
+
+body {
+    margin: 0;
+    font-family: "Edu SA Hand", system-ui!important;
+    background: linear-gradient(to bottom right,rgb(2, 1, 39),rgb(0, 75, 16));
+    color: #333;
+  }
+
+  h2{
+    font-family: 'Felipa' !important;
+    color: rgb(119, 15, 15) !important;
+    font-weight: 700 !important;
+  }
+
+  #caminoH{
+    text-align: center!important;
+    font-weight: 700 !important;
+  }
+
+  h3{
+    font-family: 'Felipa'!important;
+    font-size: 1.5em!important;
+    font-weight: 700 !important;
+  }
+
+.tab-content img{
+  width: 500px;
+}
+
+/*Parte del curso css*/
+.lookbook-track {
+  display: flex;
+  gap: 28px;
+  padding: 0 64px 40px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.lookbook-track::-webkit-scrollbar { display: none; }
+
+.lookbook-track.is-dragging { cursor: grabbing; }
+.lookbook-track.is-dragging img { pointer-events: none; }
+
+.lookbook-card {
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.lookbook-card img {
+  display: block;
+  border-radius: 32px;
+  border: 10px solid var(--white);
+  box-shadow: 0 8px 40px rgba(26, 23, 20, 0.06);
+  height: 55vh;
+  min-height: 350px;
+  width: auto;
+  object-fit: cover;
+  transition: transform 1s var(--ease-soft), box-shadow 0.8s var(--ease-soft);
+}
+
+.lookbook-card:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 56px rgba(26, 23, 20, 0.1);
+}
+
+
+  .contenedor {
+    min-width: 500px;
+    width: 80%;
+    margin: 60px auto;
+    background: #cfffeb;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: fadeUpZoom 1s ease;
+  }
+  
+  /* --- PERFIL --- */
+  header {
+    position: relative;
+    height: 350px;
+    background-image: url('recursos/fotos/fondo.jpeg');
+    border-radius:10px 10px 0 0;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-position 0.1s;
+  }
+  .perfil {
+    text-align: center;
+    margin-bottom: 30px;
+      
+  }
+  .perfil h1{
+    color: rgb(33, 32, 49);
+    font-size:3em;
+    text-shadow:2px 1px white;
+    font-family: 'Caesar Dressing';
+  }
+  
+  .foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+  }
+  
+  /* --- HISTORIA --- */
+  .historia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  
+  .texto {
+    flex: 1;
+    text-align: justify;    
+  }
+  
+  .imagen-lateral {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  /* --- LISTADO --- */
+  .intereses {
+    margin-bottom: 40px;
+  }
+  
+  .intereses h2 {
+    color: rgb(119, 15, 15)!important;
+    font-weight: 700 !important;
+  }
+  
+  .intereses ul {
+    list-style: "⭐ ";
+    padding-left: 20px;
+  }
+  
+  /* --- PODCAST --- */
+  .podcast {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .podcast audio {
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  /* --- BOTÓN VOLVER --- */
+  .volver {
+    display: inline-block;
+    background-color:  rgb(119, 15, 15);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  
+  .volver:hover {
+    background:  rgb(119, 15, 15);
+  }
+  
+  /* --- ANIMACIONES --- */
+  @keyframes fadeUpZoom {
+    from {
+      opacity: 0;
+      transform: scale(0.9) translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 700px) {
+    .historia {
+      flex-direction: column;
+    }
+    .imagen-lateral {
+      width: 100%;
+    }
+  }
+  
+
+
+
+
+
+/* --- ACORDEÓN --- */
+.preguntas {
+    margin-top: 40px;
+  }
+  
+  .preguntas h2 {
+    color: rgb(119, 15, 15);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .acordeon {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .acordeon-btn {
+    width: 100%;
+    background: rgb(119, 15, 15);
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border: none;
+    outline: none;
+    text-align: left;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    font-family: 'Edu SA Hand';
+  }
+  
+  .acordeon-btn:hover {
+    background: rgb(179, 92, 66);
+  }
+  
+  .acordeon-contenido {
+    background: #f1f1f1;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 10px;
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+  }
+  
+  .acordeon-contenido p {
+    margin: 15px 0;
+  }
+  
+  /* Cuando se abre */
+  .acordeon-contenido.activo {
+    padding: 15px;
+    max-height: 200px;
+  }
+  
+  /* Contenedor general de las pestañas */
+.trayectoria-tabs {
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+/* Barra de botones */
+.tab-buttons {
+  display: flex;
+  border-bottom: 2px solid #ccc;
+  gap: 5px;
+}
+
+.tab-btn {
+  background-color: #f1f1f1;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px 8px 0 0;
+  transition: background-color 0.3s ease;
+  font-family: "Edu SA Hand";
+}
+
+.tab-btn:hover {
+  background-color: #ddd;
+}
+
+.tab-btn.active {
+  background-color: #333; /* Cambia este color por el principal de tu anuario */
+  color: #fff;
+}
+
+/* Paneles de contenido */
+.tab-content {
+  display: none;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  animation: fadeIn 0.4s;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
