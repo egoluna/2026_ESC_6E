@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gennaro Bagaloni</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+ </head>
+
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante.png" alt="Gennaro Bagaloni" class="foto-perfil" />
+      <h1>Gennaro Bagaloni</h1>
+      <!--Remove-bg 500x500px color de fondo-->
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Mi nombre es Gennaro Bagaloni, algunos me dicen beto, naci el 23 de septiembre y tengo 18 años. Me considero una persona tranquila, graciosa y con la que se puede contar siempre.
+        </p>
+        <p>
+         Me gusta el deporte en general, especificamente tenis, futbol, padel y formula 1; tambien disfruto escuchar musica, jugar a la play, a las cartas y mas que nada estar con familia y amigos. 
+        </p>
+      </div>
+      <img src="recursos/fotos/imgderecha.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li> Enseñame a bailar</li>
+        <li> Sintigo</li>
+        <li> Luces azules</li>
+        <li> Por si mañana no estoy</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> Vigilante </li>
+        <li> En fuga </li>
+        <li> Safe </li>
+        <li> El caso hartung </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/audioanecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+      <img src="recursos/fotos/anecdota2.png" alt="Foto anecdota">
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclobas')">Ciclo basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclosup')">Ciclo superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>De esta etapa no recuerdo mucho, mas que nada de algunas personas. Me acuerdo que una vez, en una convivencia que al ir al turno mañana se hizo a la tarde/noche, llevamos a cabo varios actos recreativos y despues fuimos a Lepomm a tomar un helado.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Honestamente considero esta etapa una de las mejores de mi vida. Fueron 6 años con amigos con los que sigo teniendo trato hoy en dia, y siempre que  nos vemos recordamos con mucha alegria todo lo que pasamos juntos. Creo que lo mejor fueron esas juntadas espontaneas despues del colegio donde nos ibamos a la casa de un amigo para estar en la pileta, jugar al futbol en alguna plaza y al fifa en la play.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="ciclobas" class="tab-content">
+    <h3>Etapa: Ciclo basico </h3>
+    <p>Esta etapa tambien la disrute pero no fue igual al resto. Por un lado que yo me siguiera llevando con amigos de primaria, y la pandemia (clases virtuales, burbujas y demas) hizo que no comenzara tan bien pero luego hice grandes amigos con quienes hemos ido al shopping y hemos jugado turnos de futbol contra otros cursos. De ese entonces, me parece lo mas memorable en terminos de diversion.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+  <div id="ciclosup" class="tab-content">
+    <h3>Etapa: Ciclo superior</h3>
+    <p>Estos tres años fueron increibles. Creo que esto se debio al gran grupo de personas que tuve conmigo, siempre estuvieron para mi tanto en las buenas como en las malas. Nos habremos juntado centenas de veces y creo que nunca falto una risa, incluso en los dias de clase. Todo esto genera nostalgia y un poco de tristeza, pero estoy seguro de que a todos nos va a salir una sonrisa cuando recordemos esta etapa, y eso es lo mas importante.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/esc.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Supongo que mas alla de lo academico, tambien me desarrolle como persona.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Les diria que disfruten esta etapa y que no se rindan ante cualquier dificultad que se les presente.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que mas voy a extrañar es compartir la mañana con mis amigos.</p>
+        </div>
+        <button class="acordeon-btn">¿Como te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>En 10 años, me veo con un titulo universitario, viviendo solo en una casa con patio grande y espero que trabajando de algo que disfrute y estar rodeado de seres queridos.</p>
+        </div>
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Si, creo que dentro de todo mantiene un nivel de aprendizaje y exigencia que nos va a ayudar en un futuro.</p>
+        </div>
+        <button class="acordeon-btn">¿Cuales crees que son las mayores virtudes del grupo?</button>
+        <div class="acordeon-contenido">
+          <p>Creo que es un grupo muy compañero y donde uno la pasa bien.</p>
+        </div>
+        <button class="acordeon-btn">¿Estas orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Si, creo que es un gran logro que no hubiera sido posibe sin esfuerzo y responsabilidad.</p>
+        </div>
+      </div>
+    </section>
+    <section class="intereses"><h2>Trayectoria a la escuela</h2></section>
+    <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="recursos/fotos/carrusel1.png" class="d-block w-50 mx-auto" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="recursos/fotos/carrusel2.png" class="d-block w-50 mx-auto" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="recursos/fotos/carrusel3.png" class="d-block w-50 mx-auto" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
