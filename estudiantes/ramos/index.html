@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>María Victoria Ramos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Victoria Ramos" class="foto-perfil" />
+      <h1>⋆ María Victoria Ramos ⋆</h1>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Mi historia escolar comenzó hace muchos años, cuando todavía era muy chica y empezaba a descubrir todo lo que significaba ir al colegio. A lo largo de este recorrido pasé por distintas etapas, desde los primeros juegos y amistades en el jardín hasta los aprendizajes y experiencias de la primaria. Cada una tuvo sus propios momentos, personas y recuerdos que, de alguna manera, fueron formando parte de quien soy hoy.
+        </p>
+        <p>
+          Actualmente estoy transitando mi último año de secundaria, una etapa que disfruté muchísimo y que está llena de experiencias que voy a llevar conmigo. Al mirar hacia atrás, me doy cuenta de cuánto crecí y de todas las cosas que viví durante estos años. Esta página es una forma de reunir algunos de esos recuerdos, compartir un poquito de mi historia y guardar todo lo que significó para mí este recorrido.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li><strong>Airbag:</strong> una de mis bandas favoritas del rock argentino. Me gustan especialmente sus letras y sus melodías.</li>
+        <li><strong>Ariana Grande:</strong> me gusta cómo combina el pop con el R&B y la variedad de matices que tiene su música.</li>
+        <li><strong>Michael Jackson y Bruno Mars:</strong> me encanta el ritmo de sus canciones y la influencia del funk y el soul en su música.</li>
+        <li><strong>RAYE:</strong> una de mis artistas favoritas, me encanta su voz y la emoción que transmite en sus canciones.</li>
+      </ol>
+    </section>
+
+    <section class="intereses">
+      <h2>Mis peliculas y series que he mirado</h2>
+      <ol>
+        <li>Interstellar</li>
+        <li>F·R·I·E·N·D·S</li>
+        <li>Harry Potter 🔮</li>
+        <li>Grey's Anatomy</li>
+        <li>La La Land</li>
+        <li>The Hunger Games</li>
+      </ol>
+    </section>
+
+    <hr style="border: none; height: 3px; background-color: #bd948d; border-radius: 0 0 8px 8px; margin-top: 10px; margin-bottom: 24px;">
+    <br>
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota...</h2>
+      <audio controls>
+        <source src="recursos/audios/audio_recuerdos.mp4" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- Sección de Pestañas (Tabs) -->
+    <section class="trayectoria-tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo')">Ciclo Básico</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'comercio')">Comercio</button>
+      </div>
+
+      <!-- Contenido Jardín -->
+      <div id="jardin" class="tab-content active">
+        <h3><em>Jardín</em></h3>
+        <p>Aunque mis recuerdos de esta etapa son un poco escasos, guardo con mucho cariño algunos momentos de mi paso por el jardín. Recuerdo especialmente los juegos, las risas y el tiempo compartido con mis compañeros, cuando cualquier actividad podía convertirse en una aventura.</p>
+        <p>Uno de los recuerdos que más presente tengo es el de reunirnos todos en ronda a la hora de la merienda. Las profesoras se acercaban a cada uno para servirnos un vaso de chocolatada y asegurarse de que todos tuviéramos algo para compartir antes de volver a casa. Eran momentos sencillos, pero que hoy recuerdo con mucha ternura.</p>
+        <p>Por fuera del jardín, también recuerdo haber compartido gran parte de mi tiempo con mis hermanos. Pasábamos horas jugando juntos, inventando actividades y encontrando siempre alguna forma de divertirnos. Sin duda, esos momentos forman una parte muy linda de mis recuerdos de la infancia.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/jardin01.jpg.jpeg" alt="Foto Jardín">
+          <img src="recursos/fotos/jardin02.jpg.jpeg" alt="Foto Jardín">
+          <img src="recursos/fotos/jardin03.jpg.jpeg" alt="Foto Jardín">
+        </div>
+      </div>
+
+      <!-- Contenido Primaria -->
+      <div id="primaria" class="tab-content">
+        <h3><em>Primaria</em></h3>
+        <p>De mi paso por la primaria guardo muchos recuerdos lindos, especialmente de los recreos, que eran, sin duda, uno de los momentos más esperados del día. Aprovechábamos cada minuto para jugar, recorrer y escabullirnos por distintos rincones de la escuela, intercambiar figuritas y charlar con nuestros amigos. Siempre encontrábamos algo para hacer y cualquier pequeño momento podía convertirse en una anécdota.</p>
+        <p>Recuerdo con mucho cariño esas pequeñas rutinas que, en su momento, parecían parte de cualquier día de clases, pero que hoy extraño y valoro de otra manera. Más allá de las actividades y los aprendizajes, fueron las amistades, las risas y todos esos momentos compartidos los que hicieron que esta etapa fuera tan especial.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/primaria01.jpg.jpeg" alt="Foto Primaria">
+        </div>
+      </div>
+
+      <!-- Contenido Escuela de Ciclo Básico -->
+      <div id="ciclo" class="tab-content">
+        <h3><em>Escuela de Ciclo Básico</em></h3>
+        <p>La Escuela Ciclo Básico significó el comienzo de una nueva etapa en mi vida. Ingresé cuando la pandemia de COVID-19 todavía seguía su curso y recuerdo especialmente las primeras clases, en las que asistíamos organizados en «burbujas», nos sentábamos separados y escuchábamos a los profesores desde nuestros bancos. Sin duda, fue una época inolvidable, llena de cambios, desafíos y experiencias nuevas que marcaron el inicio de mi recorrido por la secundaria.</p>
+        <p>Con el paso del tiempo, las clases fueron retomando su normalidad y comencé a vivir cada vez más experiencias junto a mis compañeros y profesores. Poco a poco, la escuela se convirtió en un espacio de aprendizaje, amistad y crecimiento personal, donde compartí momentos que quedarán guardados en mi memoria. </p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/ciclo01.jpg.jpeg" alt="Foto Ciclo Básico">
+        </div>
+      </div>
+
+      <!-- Contenido Escuela Superior de Comercio -->
+      <div id="comercio" class="tab-content">
+        <h3><em>Escuela Superior de Comercio</em></h3>
+        <p>A diferencia de las etapas anteriores, tengo muchos más recuerdos de mi paso por la Escuela Superior de Comercio, quizás porque todavía estoy transitando esta última parte. Recuerdo todas las veces que decía que ya quería terminar el colegio, tener más independencia y poder tomar mis propias decisiones. Sin embargo, ahora que ese momento está cada vez más cerca, no puedo evitar pensar que debería haber disfrutado y valorado un poco más cada día.</p>
+        <p>Fue una etapa que disfruté muchísimo y que, cuando pienso en ella, recuerdo llena de risas, charlas, recreos y momentos compartidos con mis compañeros. Desde las conversaciones interminables hasta las ocurrencias que terminaban haciéndonos reír a todos, son justamente esas pequeñas cosas las que hoy hacen que me cueste imaginar que dentro de poco van a formar parte de mis recuerdos.</p>
+        <p>Me llevo amistades, experiencias y un montón de anécdotas que seguramente voy a recordar durante muchos años. Aunque durante mucho tiempo esperé que llegara el momento de terminar, hoy entiendo que voy a extrañar mucho esta etapa y todo lo que significó para mí.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/secundaria01.jpg.jpeg" alt="Foto Secundaria">
+          <img src="recursos/fotos/secundaria02.jpg.jpeg" alt="Foto Secundaria">
+        </div>
+      </div>
+    </section>
+
+    <br>
+    <br>
+
+    <h2>Mi recorrido hasta la escuela...</h2>
+
+    <!-- SECCIÓN: CAROUSEL DE FOTOS -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="recursos/fotos/c1.jpeg.png" class="d-block w-100" alt="casa">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Mi Casa</h5>
+            <p>Las puertas de mi casa, testigos de mi salida cada mañana.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="recursos/fotos/c2.jpeg" class="d-block w-100" alt="auto">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>El Auto</h5>
+            <p>Los incontables trayectos en auto camino a clases.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="recursos/fotos/c3.jpeg" class="d-block w-100" alt="escuela">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>La Escuela</h5>
+            <p>La puerta de la escuela, que me daban la bienvenida todos los días al empezar las clases.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+
+    <br>
+    <br>
+
+    <hr style="border: none; height: 3px; background-color: #bd948d; border-radius: 0 0 8px 8px; margin-top: 10px; margin-bottom: 24px;">
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo...</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Este año aprendí que muchas veces estamos tan pendientes de lo que viene después que nos olvidamos de disfrutar lo que estamos viviendo. Durante mucho tiempo esperé terminar el colegio y tener más independencia, pero ahora que ese momento está tan cerca, entiendo lo importante que es valorar cada etapa mientras la estamos viviendo. También aprendí a confiar más en mí misma, a enfrentar nuevos desafíos y, sobre todo, a disfrutar el presente sin estar siempre pensando en lo que viene después.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Les aconsejaría que disfruten mucho de este último año, que aprovechen cada momento con sus compañeros y que no estén siempre pendientes de cuándo va a terminar. Parece que falta mucho, pero el tiempo pasa más rápido de lo que imaginan. También les diría que presten atención en clase, que se comprometan con sus estudios y que empiecen a prepararse para lo que viene después del colegio.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que más voy a extrañar son mis amigos y todos los momentos que compartimos durante estos años. Las charlas, las risas, las ocurrencias en clase y hasta esos días en los que simplemente nos acompañábamos. También voy a extrañar a los profesores, no solo por lo que nos enseñaron, sino por los momentos compartidos, las anécdotas y la forma en que cada uno dejó su huella en esta etapa.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo me veo dentro de 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Dentro de diez años espero poder mirar hacia atrás y sentirme conforme con las decisiones que haya tomado y el camino que haya elegido. Sé que seguramente habrá desafíos y momentos difíciles, pero espero haber aprendido de ellos y sentirme tranquila y feliz con la vida que construí. Ojalá haya podido cumplir muchas de mis metas y sueños, pero también haberme animado a salir de mi zona de confort, conocer nuevos lugares, vivir experiencias diferentes y seguir descubriendo cosas sobre mí misma.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué me deja mi paso por esta escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Creo que mi paso por esta escuela me deja, sobre todo, muchos recuerdos y personas que hicieron que estos años fueran especiales. Me llevo las amistades que fui construyendo, las risas en clase, las charlas y todas esas pequeñas cosas que, aunque en el momento parecían parte de la rutina, hoy sé que voy a extrañar. También me llevo aprendizajes, experiencias y momentos que me ayudaron a crecer. Me voy contenta por todo lo vivido y con un poco de nostalgia por saber que esta etapa está llegando a su fin.</p>
+        </div>
+
+        <button class="acordeon-btn">Virtudes del grupo</button>
+        <div class="acordeon-contenido">
+          <p>Si hay algo que caracteriza a nuestro curso es la buena energía y el sentido del humor que siempre nos acompañan. Aunque a veces estemos divididos en distintos grupos, sabemos que podemos contar unos con otros y que siempre estamos dispuestos a ayudar y apoyar a nuestros compañeros. Somos un curso con una gran diversidad de personalidades y gustos, que, a pesar de nuestras diferencias, logra compartir momentos y risas.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Sí, estoy muy orgullosa de mi trayectoria a lo largo de mi vida académica. Siento que aproveché cada etapa y que, al mirar hacia atrás, no me llevo arrepentimientos ni malos momentos, sino experiencias y aprendizajes que me ayudaron a crecer.</p>
+        </div>
+      </div>
+    </section>
+
+    <br><br><br>
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+    <br>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
