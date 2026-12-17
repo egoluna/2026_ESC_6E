@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Irish+Grover&family=Luckiest+Guy&display=swap');
+
+
+body {
+    margin: 0;
+    font-family: "Delius", system-ui;
+    background: linear-gradient(to bottom right, #800020, #660033);
+    color: #2d2426;
+  }
+  
+  .contenedor {
+    min-width: 500px;
+    width: 80%;
+    margin: 60px auto;
+    background: #faf6f2;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: fadeUpZoom 1s ease;
+  }
+  
+  /* --- PERFIL --- */
+header {
+    font-family: "Irish Grover", cursive;
+    position: relative;
+    height: 350px;
+    background-image: url('recursos/fotos/fondo_portada1.jpg');
+    border-radius:10px 10px 0 0;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-position 0.1s;
+}
+  .perfil {
+    text-align: center;
+    margin-bottom: 30px;
+      
+  }
+  .perfil h1{
+    font-size:3em;
+    text-shadow:2px 1px white;
+  }
+  
+  .foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+  }
+  
+  /* --- HISTORIA --- */
+  .historia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  
+  .texto {
+    flex: 1;
+    text-align: justify;    
+  }
+  
+  .imagen-lateral {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  /* --- LISTADO --- */
+  .intereses {
+    margin-bottom: 40px;
+  }
+  
+  .intereses h2 {
+    color: #660033;
+  }
+  
+  .intereses ul {
+    list-style: "⭐ ";
+    padding-left: 20px;
+  }
+  
+  /* --- PODCAST --- */
+  .podcast {
+    color: #660033;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .podcast audio {
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  /* --- BOTÓN VOLVER --- */
+  .volver {
+    display: inline-block;
+    background-color:  #800020;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  
+  .volver:hover {
+    background: #b5525c;
+  }
+  
+  /* --- ANIMACIONES --- */
+  @keyframes fadeUpZoom {
+    from {
+      opacity: 0;
+      transform: scale(0.9) translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 700px) {
+    .historia {
+      flex-direction: column;
+    }
+    .imagen-lateral {
+      width: 100%;
+    }
+  }
+  
+
+.galeria-etapa {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria-etapa img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Fotos grupales */
+.galeria-etapa img[alt*="grupal"] {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+}
+
+
+/* --- ACORDEÓN --- */
+.preguntas {
+    margin-top: 40px;
+  }
+  
+  .preguntas h2 {
+    color: #800020;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .acordeon {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .acordeon-btn {
+    width: 100%;
+    background: #800020;
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border: none;
+    outline: none;
+    text-align: left;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+  }
+  
+  .acordeon-btn:hover {
+    background: #b5525c;
+  }
+  
+  .acordeon-contenido {
+    background: #f1f1f1;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 10px;
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+  }
+  
+  .acordeon-contenido p {
+    margin: 15px 0;
+  }
+  
+  /* Cuando se abre */
+  .acordeon-contenido.activo {
+    padding: 15px;
+    max-height: 200px;
+  }
+  
+  /* Contenedor general de las pestañas */
+.trayectoria-tabs {
+  margin: 2rem auto;
+  max-width: 800px;
+}
+
+/* Barra de botones */
+.tab-buttons {
+  display: flex;
+  border-bottom: 2px solid #ccc;
+  gap: 5px;
+}
+
+.tab-btn {
+  background-color: #800020;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px 8px 0 0;
+  transition: background-color 0.3s ease;
+}
+
+.tab-btn:hover {
+  background-color: #b5525c;
+}
+
+.tab-btn.active {
+  background-color: #800020; /* Cambia este color por el principal de tu anuario */
+  color: #fff;
+}
+
+/* Paneles de contenido */
+.tab-content {
+  display: none;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  animation: fadeIn 0.4s;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Contenedor de la sección */
+.momentos {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.momentos h2 {
+  color: #800020;
+  margin-bottom: 1.5rem;
+}
+
+/* Marco del carrusel */
+.carousel-fade {
+  position: relative;
+  width: 100%;
+  height: 460px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Cada diapositiva apilada y oculta por defecto */
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+/* Diapositiva visible */
+.slide.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Degradado oscuro abajo para leer mejor el texto */
+.slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(35, 0, 12, 0.82) 0%,
+    rgba(35, 0, 12, 0.15) 55%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Texto sobre la foto */
+.caption {
+  position: absolute;
+  left: 50%;
+  bottom: 1.75rem;
+  transform: translateX(-50%);
+  width: 85%;
+  z-index: 2;
+  text-align: center;
+}
+
+.caption h3 {
+  color: #660033;
+  margin: 0 0 0.35rem;
+}
+
+.caption p {
+  color: #FAF3E0;
+  margin: 0;
+}
+
+/* Botones anterior / siguiente */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  background: rgba(59, 0, 20, 0.65);
+  color: #FAF3E0;
+  border: 1px solid rgba(243, 229, 171, 0.35);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.prev {
+  left: 1rem;
+}
+
+.next {
+  right: 1rem;
+}
+
+.prev:hover,
+.next:hover {
+  background: #D4AF37;
+  color: #3B0014;
+}
+
+/* Ajuste para celular */
+@media (max-width: 768px) {
+  .carousel-fade {
+    height: 290px;
+  }
+
+  .caption {
+    bottom: 1rem;
+    width: 90%;
+  }
+
+  .prev,
+  .next {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+}

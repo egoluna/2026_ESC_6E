@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucia Mazzella</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante1.jpg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Lucia Mazzella</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          En la película "Las ventajas de ser invisible", hay una frase que siempre tuve presente;
+          ¨I know these will all be stories someday, and our pictures will become old photographs. We'll all become somebody's mom or dad, but these moments are not just stories, this is HAPPENING. You are alive, and in this moment I swear we are INFINITE.¨
+          
+        </p>
+        <p>
+         A veces no nos damos cuenta de que estamos viviendo momentos que algún día vamos a extrañar. Y quizás eso sea lo más lindo de crecer: descubrir el valor de todo lo que vivimos.
+        </p>
+         No sé exactamente qué viene después, pero sé que una parte de mí siempre va a quedarse en estos años, en estos lugares y en cada recuerdo que construí.
+        <p>
+          
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Me encanta escuchar canciones de artistas como <strongZ>Michael Jackson</strongZ>, <strong>Bruno Mars</strong>, y demás. </li>
+        <li>Hay veces que me suelo convertir en una señora y escucho <strong>Alejandro Sanz</strong></a></li>
+        <li>Claramente no puede faltar algo nacional; <strong>Cerati</strong>, <strong>Los Piojos</strong>y <strong>Emilia</strong>.</li>
+        <li>También disfruto mucho del rock internacional, con bandas como <strong>Nirvana</strong>, <strong>Guns N' Roses</strong>, <strong>Coldplay</strong>, <strong>Oasis</strong> .</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li><strong>Fantasía y ciencia ficción:</strong> Harry Potter, Percy Jackson y Los juegos del hambre.</li>
+        <li><strong>Películas que me encantan:</strong> Stranger Things y The Walking Dead.</li>
+        <li><strong>Películas que me marcaron:</strong> Dead Poets Society y El sexto sentido.</li>
+        <li><strong>Mi lado más infantil:</strong> Charlie y la fábrica de chocolate y Chestnut.</li>
+        <li><strong>Acción:</strong> Rápidos y furiosos.</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-01 at 22.04.37.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo')">Ciclo básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'info')">Informática</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>2012 - 2014</h3>
+    <p>Donde empezó todo: tardes de juegos, primeros amigos, odiar tener que peinarme y hasta faltar al jardín para no perderme <em>Violetta</em> al mediodía. Recuerdos simples quie, aunque pase el tiempo, siempre sacan una sonrisa. </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin1.jpg" alt="Foto Jardín sola">
+      <img src="recursos/fotos/jardin3.jpg" alt="Foto Jardín amigo">
+      <img src="recursos/fotos/jardin2.jpg" alt="Foto Jardín grupal">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>2015 - 2020</h3>
+    <p>Una etapa llena de aprendizajes, recreos de mucha mancha y amistades que empezaron a hacerse más fuertes. Fue el momento de las primeras carpetas, los actos, risas en el aula y un montón de anécdotas. También fue una época distinta, marcada por el 2020 y la llegada de la pandemia, cuando el aula se mudó de golpe a una pantalla y tuvimos que aprender a cursar desde casa.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria1.jpg" alt="Foto Primaria grupal">
+      <img src="recursos/fotos/primaria2.jpg" alt="Foto Primaria primo">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="ciclo" class="tab-content">
+    <h3>2021 - 2023</h3>
+    <p>Tres años de ciclo básico que marcaron un cambio de ritmo, empezando en 2021 entre burbujas y cuidados por el COVID hasta que, recién a mitad de año, pudimos juntarnos todo el curso. Entre nuevas materias, amistades que se consolidan, la llegada de fiestas de quince y el desafío de elegir orientación, quedó una etapa llenisima de recuerdos. Cuanto te extraño 3I!</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo1.jpg" alt="Foto ciclo yo">
+      <img src="recursos/fotos/ciclo2.jpg" alt="Foto ciclo grupal">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="info" class="tab-content">
+    <h3>2024 - 2026</h3>
+    <p>Arrancar la orientación Informática dio un poco de miedo al principio porque implicaba separarme de mi grupo de amigos, pero por surte éramos cinco los que veníamos del mismo curso de ciclo (Jade, Lupu, Fe y vicky). Pasar de un curso super bovhinvhero a uno re tranquilo fue también un gran cambio: se armo un grupo buenísimo con el que empezamos a salir y a ayudarnos entre todos, preguntándonos y explicándonos distintos temas. Hoy, terminando mi último año, me llevo el mejor cierre de toda esta etapa.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/info1.jpg" alt="Foto Secundaria 1">
+      <img src="recursos/fotos/info2.jpg" alt="Foto Secundaria 2">
+      <img src="recursos/fotos/info3.jpg" alt="Foto Secundaria 3">
+      <img src="recursos/fotos/info4.jpg" alt="Foto Secundaria 4">
+      <img src="recursos/fotos/info5.jpg" alt="Foto Secundaria 5">
+      <img src="recursos/fotos/info6.jpg" alt="Foto Secundaria 6">
+      <img src="recursos/fotos/info7.jpg" alt="Foto Secundaria 7">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Carrusel -->
+        <section class="momentos">
+            <h2>Rutina de ida a la escuela</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/momentos1.jpg" alt="Momento 1">
+                <div class="caption">
+                    <h3>Desayuno</h3>
+                    <p>Claramente este no es mi desayuno, pero no ecnontre foto.</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos2.JPG" alt="Momento 2">
+                <div class="caption">
+                    <h3>Rumbo a la escuela</h3>
+                    <p>Mis papas siempre me llevaron a la escuela! Desde jardin hasta secundario, gracias!</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos3.JPG" alt="Momento 3">
+                <div class="caption">
+                    <h3>Escuela</h3>
+                    <p>Y llegamos, como siempre dije, a la carcel.</p>
+                  </div>
+              </div>
+              
+              
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que el tiempo vuela cuando estás rodeado de las personas correctas y que lo más valioso no siempre está en los libros, sino en aprender a trabajar en equipo, a superar los momentos de estrés antes de los exámenes y a disfrutar cada día como si fuera el último.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>No se estresen de más por las notas y no dejen todo para el último día, pero sobre todo: disfruten el proceso. Participen en todo lo que puedan, ríanse mucho en los recreos y valoren a sus compañeros, porque cuando menos lo esperen van a estar escribiendo su propio anuario.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>La rutina compartida: llegar todas las mañanas y saber que ahí van a estar mis amigos, las charlas interminables en los pasillos, las risas en medio de una clase seria y esa sensación de estar en un lugar donde todos nos conocemos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo me veo dentro de 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Me veo habiendo cumplido varias de las metas que hoy parecen lejanas, trabajando en algo que me apasione, rodeado de gente que quiero y recordando esta etapa con una sonrisa, sabiendo que todo empezó acá.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que me deja mi paso por esta escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Me deja mucho más que conocimientos: me deja amigos que se convirtieron en familia, anécdotas inolvidables, valores para enfrentar lo que venga y la seguridad de saber quién soy y hasta dónde puedo llegar.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fedra Gonzalez Losada</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/yo.jpeg" alt="Fedra Gonzalez Losada" class="foto-perfil" />
+      <h1>Fedra Gonzalez Losada</h1>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Cada etapa dejó una huella, cada año tuvo algo especial y cada experiencia, de una u otra manera, contribuyó a formar la persona que soy hoy. Llego el día de despedirse de la escuela secundaria, ¡Que nostalgia!
+        </p>
+        <p>
+          Esta página es una pequeña forma de detener el tiempo por un instante, de mirar hacia atrás y de recordar que, aunque hoy se cierre este capítulo, todo lo aprendido, las personas que conocí y los momentos compartidos siempre serán parte de mí. Porque algunas etapas terminan, pero hay recuerdos que nos acompañan para toda la vida.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>En mi tiempo libre me gusta...</h2>
+      <ol>
+        <li>Leer</li>
+        <li>Escribir</li>
+        <li>Jugar juegos de mesa</li>
+        <li>Bailar</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Las lecturas que más disfruté..</h2>
+      <ol>
+        <li>Percy Jackson - Los Héroes del Olimpo </li>
+        <li>Harry Potter y el Prisionero de Azkaban </li>
+        <li>La saga Tres Coronas Oscuras</li>
+        <li>Érase una vez un corazón roto</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/miaudio.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria01')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria02')">Escuela Superior de Comercio</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin2.jpg" width="250px" alt="En un acto del jardín">
+      <img src="recursos/fotos/jardin1.jpg" height="390px" alt="Con el guardapolvo">
+        <img src="recursos/fotos/dinosaurios.jpeg" alt="Con los dinosaurios" height="400px" width="245px">
+        <img src="recursos/fotos/enbautismo.jpeg" alt="En el bautismo" height="400px" width="320x">
+      </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primerdia.jpg" width="250" alt="Mi primer día en la escuela primaria">
+      <img src="recursos/fotos/zumba.JPG" width="250" alt="Con ropa de zumba">
+      <img src="recursos/fotos/enelpatio.jpeg" alt="En el patio" height="400px">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Básico -->
+  <div id="secundaria01" class="tab-content">
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/conLuma.png" alt="Con los Lu Mazzella" width="500px">
+      <img src="recursos/fotos/ro.png" alt="Con Romeo" width="250px" height="378px">
+      <img src="recursos/fotos/15v.jpeg" alt="En el 15 de Vicky" height="560px">
+      <img src="recursos/fotos/misxv.jpeg" alt="En mis XV" height="500px">
+    </div>
+  </div>
+
+  <!-- Contenido Escuela de comercio -->
+  <div id="secundaria02" class="tab-content">
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/amigas.JPG" alt="Con Sele y Vicky" width="500px">
+      <img src="recursos/fotos/conelcurso.JPG" alt="Foto con el curso" width="500px">
+      <img src="recursos/fotos/gorras.jpeg" alt="Temática turros" width="500px" height="450px">
+    </div>
+  </div>
+</section>
+
+
+ <!-- Sección Carrusel -->
+        <section class="momentos">
+            <h2>De camino a la escuela</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/conp.jpeg" alt="Momento 3">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/auto.jpeg" alt="Momento 2">
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">Cómo me veo en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Me veo disfrutando de viajar y de momentos de tranquilidad en mi propia casa leyendo, cocinando, pasando tiempo en familia.</p>
+        </div>
+
+        <button class="acordeon-btn">Conseguí lo que esperaba? Estoy satisfecha con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Sí me siento muy contenta con mi trayectoria en la escuela secundaria. Me llevo muchos aprendizajes que van más allá del contenido de una materia.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué voy a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Siempre voy a extrañar y recordar con mucho carińo aquellos profesores que no solo me conocieron como alumna sino también como persona. Y no hace falta mencionar las charlas con amigas y las risas compartidas<br><br>
+          
+            (Hay personas que no voy a extrañar y me alegro de no volver a ver ja-ja)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+ 
+ 

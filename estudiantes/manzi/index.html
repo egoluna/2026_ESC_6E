@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maria Bianca Manzi</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Maria Bianca Manzi</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          María Bianca Manzi es estudiante de la Escuela Superior de Comercio en la ciudad de Bahía Blanca. Hizo su
+          primaria en la escuela La Inmaculada que posteriormente se llamó La Salle y en primero de secundario decidió
+          continuar sus estudios en la escuala de la Universidad Nacional del Sur.
+        </p>
+        <p>
+          Es una persona divertida, amable y cariñosa que le gusta leer, escribir y pintar y es fanática 
+          de los chihuahuas y las focas.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>The Greatest-Billie Eilish</li>
+        <li>Softcore-The Neighbourhood</li>
+        <li>Ain´t in LA-ADÉLA</li>
+        <li>THE DINNER-Billie Eilish</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Intrestelar</li>
+        <li>La Odisea</li>
+        <li>Los Juegos del Hambre</li>
+        <li>Teléfono Negro</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/ringtones-super-mario-bros.m4a" type="audio/mpeg" />
+        
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclobasico')">Ciclo Basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclosuperior')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Recuerdo que mi abuelo me buscaba del jardín y me traía un puñado de nueces envueltas en una
+      servilleta que me había preparado mi abuela y yo me ponía muy contenta.
+    </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Recuerdo que lo más divertido de esta etapa era cuando, después de clases, ibamos a algun cumpleaños porque
+      nos resultaba divertido estar con otra ropa que nos sea el uniforme.
+    </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="ciclobasico" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <p>En esta etapa iba a la tarde y me encantaba sacar fotos del cielo desde el primer y segundo piso 
+      y subirla a las redes sociales o guardarlas porque me daban nostalgia.
+    </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclobasico.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+
+  <div id="ciclosuperior" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>En esta etapa lo que más voy a recordar fueron todos los últimos momentos que pasamos en la secundaria
+      que cada que nos enterabamos de que iba a ser la última vez de algo nos emocionabamos y nos daba mucha nostalgia
+    </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclosuperior1.jpg" alt="Foto Secundaria">
+      <img src="recursos/fotos/ciclosuperior2.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí a relajarme más con el tema del colegio y a estudiar cada vez mejor</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no memoricen todo sino que lo entiendan para que puedan saber mediante el razonamiento.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Los momentos con amigas/os y las horas libres jugando al truco.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>En un departamento con un chihuahua</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás satisfecho con la escuela?¿Cumpliste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Estoy satisfecha y pude cumplir con lo que quería que fue aprender de programación y saber si era a lo que me quería dedicar</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Me siento contenta con lo que logré y creo que me ayudó mucho a ser más eficiente y a estudiar mejor</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

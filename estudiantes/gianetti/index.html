@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Ignacio Gianetti</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/actual.png" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Juan Ignacio Gianetti</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Me llamo Juan Ignacio Gianetti, voy a informática en Escuela Superior de Comercio y cumplo el 27 de noviembre. Quiero ser un soldador calificado y voy a tratar de dedicarle la mayor cantidad de tiempo posible, porque es lo que me gusta y quiero poder trabajar de esto.
+        </p>
+        <p>
+           Dedique una gran parte de mi vida a las artes marciales y al gimnasio, pero terminé dejándolos por dolores en le cuerpo, a pesar de que me iba bien haciéndolos. Hoy en día juego principalmente al pádel desde enero de este año, que me permitió conocer mucha gente y entreno en mi casa.
+        </p>
+      </div>
+      <img src="recursos/fotos/grupo1.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Kanye West </li>
+        <li>Intoxicados </li>
+        <li>Red Hot Chilli Peppers</li>
+        <li>Cheto mal - Julio Pitbull</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Okupas </li>
+        <li>Bastardos sin Gloria </li>
+        <li>Pulp Fiction </li>
+        <li>The Office </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo')">Ciclo</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'comercio')">Comercio</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>En el jardín hice amigos que sostuve en la primaria y fueron los unicos compañeros que conocía cuando cambié de escuela, la pasaba muy bien, pero no me acuerdo de mucho.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Mi primaria fue muy divertida, tuve muchos amigos y era muy feliz. Comenzé a hacer deporte y en los ultimos años empecé con las artes marciales, que fueron practicamente mi vida. Además era muy estudioso y me iba muy bien con las materias.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="ciclo" class="tab-content">
+    <h3>Etapa: Ciclo</h3>
+    <p>Cuando recien había entrado al Ciclo tenia mucho miedo, porque no conocía a nadie y no tenía amigos porque los de primaria ya no querían juntarse, además de que fue durante la pandemia. Tuve momentos muy bajos pero hice un grupo de amigos que todavía conservo y conocí a mi mejor amigo. Pude superar mis miedos y aprendí a socializar con gente desconocida, que me ayudó mucho en el futuro.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+    
+    <div id="comercio" class="tab-content">
+    <h3>Etapa: Comercio</h3>
+    <p>Mi etapa en comercio fue muy linda, agradezco a los profesores y a mis a los compañeros que tuve la suerte de tener. Tenemos un grupo de amigos muy grande desde el comienzo de 4to y compartimos mucho entre nosotros. Fue muy exigente a nivel de estudio, pero estoy orgulloso de haber podido llevar las materias al día y tuve muchos viajes que la pase muy bien.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/comercio.jpeg" alt="Foto Comercio">
+    </div>
+  </div>
+</section>
+<div class="fotogrupo">
+<img src="recursos/fotos/grupo3.jpeg" alt="Foto grupo de amigos" id="grupo2">
+</div>
+<!-- GALERÍA CAMINO A LA ESCUELA -->
+<section class="carrusel">
+    <h2>Mi camino a la escuela</h2>
+    <p>Algunos lugares y momentos de mi recorrido hasta la escuela.</p>
+
+    <div class="carrusel-contenedor">
+        <button class="carrusel-btn" onclick="cambiarFoto(-1)">❮</button>
+
+        <img id="fotoCarrusel" src="recursos/fotos/auto.jpg" alt="Mi camino a la escuela">
+
+        <button class="carrusel-btn" onclick="cambiarFoto(1)">❯</button>
+    </div>
+</section>
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Este año aprendí un poco de la vida universitaria, a competir y a lidiar con la frustración.</p>
+        </div>
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>A los que vienen les recomiendo estudiar durante el año para poder tener tranquilidad al final y poder centrarse en su vida, como salir o poder pensar en los años próximos y prepararse para entrar en una universidad, o lo que sea que vayan a hacer en su futuro.</p>
+        </div>
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar ver a mis amigos en el día a día y la cantidad de tiempo libre que tengo.</p>
+        </div>
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>En 10 años me veo con pelo y con experiencia soldando. Seguramente siga jugando al padel y ojalá tenga trabajos para hacer.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás satisfecho con la escuela? ¿Conseguiste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>La escuela no me falló, sin embargo me dejo de gustar la informática hace tiempo y eso no lo pude preveer. El último año fue muy duro porque no tenía motivación para trabajar, pero pude aprobar todo sin llevarme materias que era mi objetivo.</p>
+        </div>
+
+        <button class="acordeon-btn">Virtudes del grupo</button>
+        <div class="acordeon-contenido">
+          <p>Un grupo muy unido, activo, inteligente y de pocos conflictos. Fue un gusto tenerlos de compañeros.</p>
+        </div>
+        
+        <button class="acordeon-btn">¿Estás orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Mantuve un muy buen promedio en ciclo, entre a la materia que quería, nunca me lleve ninguna materia y desaprobé menos de 5 pruebas en toda mi vida. Estoy contento con mi trayectoria por haber hecho todo eso con muy poco esfuerzo, nunca sentí presión por aprobar pero me gusta la tranquilidad.</p>
+        </div>
+      </div>
+    </section>
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
