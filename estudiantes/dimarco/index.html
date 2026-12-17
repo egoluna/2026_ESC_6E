@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vito Di Marco</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/vito1.png" alt="Vito Di Marco" class="foto-perfil" />
+      <h1>Vito Di Marco</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Creo que soy una creativa, curiosa y sociable. Me gusta aprender cosas nuevas, conocer diferentes formasde expresarme y enfrentar desafios. Me interesa el arte , la musica y la moda.
+          Me encanta tocar la guitarra, dibujar , pintar y todo lo que tenga que ver con explotar mi creatividad. soy de river me gusta leer y los videojuegos.
+        </p>
+        <p>
+          Creo que soy alguien que aprende rapido, se adapta a distintas situaciones y busca mejorar y aprender constantemente. Me gusta probar cosas nuevas y encontrar mi propio camino. No me gusta quedarme siempre igual, prefiero explorar nuevas y hacer algo que realmente me apsione.
+        </p>
+      </div>
+      <img src="recursos/fotos/fotolateral.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li> John Mayer </li>
+        <li> Ozzy Osbourne </li>
+        <li> Pantera </li>
+        <li> Guns N Roses </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> The bear </li>
+        <li> Interestellar </li>
+        <li> El Secreto De Sus Ojos </li>
+        <li> La Isla Siniestra </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdotga.mp4" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'Ciclo Basico')">Ciclo Basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'Ciclo Superior Comercio')">Ciclo Superior Comercio</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: jardin</h3>
+    <p>La verdad es que no me acuerdo mucho de esa epoca porque era muy chico pero si me acuerdo es de salir del jardin e ir a almorzar a lo de mis abuelos y ver dragonball con mi abuelo y jugar toda la tarde. otra cosa que me acuerdo es de ver a mis papas actuar una obra de peter pan cada uno como un personaje , la pase excelente.
+  
+    </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Esta etapa la recuerdo mucho mas ya que fue una etapa que recuerdo con mucho amor , fue la primera vez que empece a relacionarme con gente a la que hoy sigo llamando amigos y nos seguimos relacionando y riendonos de todo lo que haciamos en primaria y fuera de ella tambien, recuerdo ir a jugar a la plaza a la pelota , o los cumpleaños donde saltabamos corriamos y  jugabamos para todos lados , las pijamadas eran lo mas divertido. la verdad es que me considero afortunado de seguir llamando amigos a la gente con la que convivi toda mi niñez. </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Basico -->
+  <div id="Ciclo Basico" class="tab-content">
+    <h3>Etapa: Ciclo Basico</h3>
+    <p> La Verdad es que esta etapa si bien es mas reciente la recuerdo con menos cariño que las anteriores. esto es porque ya aca fue todo nuevo , si bien me encanto todas las nuevas experiencias que vivi , ir a monte en primavera , las primeras salidas de nocxhe  , no le tengo tanto cariño como a ciclo superior o como a la primaria.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclobasico.png" alt="Foto ciclobasico">
+    </div>
+  </div>
+</section>
+
+<!-- Contenido Ciclo Superior -->
+  <div id="Ciclo Superior Comercio" class="tab-content">
+    <h3>Etapa: Ciclo Superior Comercio</h3>
+    <p>Esta etapa es la que mas cariño le tengo de todo , no solo por toda la gente con la que convivi , sino tambien por las experiencias unicas que vivi y las lecciones que aprendi. que me van a forjar como persona en el futuro , me voy con una de las mejores lecciones que me dieron todos , no solo lo que me enseñan los profes sino tambien lo que aprendi , a no dejar todo a ultimo momento , a que si hay que contar algo siempre hay alguien para escuchar , y que los profes siempre estan para ayudar y nunca quieren algo malo , sino que quieren que saques tu mejor version y tu maximo potencial , por eso y muchas otras cosas es que es una de las mejores etapas de toda mi vida</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclosuperiro.jpeg" alt="Foto comercio">
+    </div>
+  </div>
+</section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que no todo sale como uno espera y que muchas veces hay que adaptarse, tener paciencia y seguir adelante. 
+            También aprendí a conocerme un poco más, a reconocer lo que me gusta y lo que quiero para mi futuro. Me di cuenta de que la escuela no solamente te enseña materias,
+             sino también a relacionarte con otras personas y a resolver situaciones y valerse por uno mismo.</p>
+        </div>
+        
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten la etapa, que no se preocupen solamente por las notas y que aprovechen el tiempo con sus compañeros. Que se animen a probar cosas nuevas, 
+            que no se comparen con los demás y que entiendan que cada uno tiene sus tiempos. Cuando se quieran dar cuenta, ya van a estar terminando.</p>
+        </div>
+
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Me veo trabajando de algo que realmente me guste, probablemente relacionado con la gastronomía o el arte. Me gustaría ser independiente, 
+            tener mis propios proyectos, seguir aprendiendo y poder vivir de lo que me apasiona. No tengo todo definido, pero sí sé que quiero construir una vida a mi manera y con mis gustos.</p>
+          </div>
+
+          <div class="acordeon">
+           <button class="acordeon-btn">¿Estás satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Sí, aunque hubo momentos buenos y otros no tanto. Creo que la escuela me dejó experiencias,
+             amistades y aprendizajes que van más allá de lo académico. Seguramente hay cosas que cambiaría, pero forma parte de una etapa importante de mi vida.</p>
+          </div>
+
+          <div class="acordeon">
+           <button class="acordeon-btn"> ¿Conseguiste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>En algunas cosas sí y en otras no. Creo que al principio tenía expectativas diferentes, pero con el tiempo fui cambiando y descubriendo otros intereses. 
+            Más que conseguir todo lo que esperaba, siento que me llevo experiencias y aprendizajes que me ayudaron a descubrir qué quiero hacer después.</p>
+          </div>
+
+          <div class="acordeon">
+           <button class="acordeon-btn">Virtudes del grupo</button>
+        <div class="acordeon-contenido">
+          <p>Yo creo que este grupo es muy diverso y que cada persona aporta algo único. 
+            Me gustan las interacciones y la colaboración que se da entre nosotros. ya que aunque cada uno no se relacione con todos siempre sabemos que y como ayudarnos entre todo , considero que no hay hubo ni va a haber un grupo mas unido quie 6E  </p>
+          </div>
+
+          <div class="acordeon">
+           <button class="acordeon-btn">¿Estás orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Sí, estoy orgulloso. No porque haya hecho todo perfecto, sino porque llegué hasta acá, atravesando momentos buenos, dificultades y cambios personales.
+             Siento que crecí bastante durante estos años y que hoy tengo más claro quién soy, qué cosas me gustan y qué quiero buscar en el futuro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!--carrusel-->
+<section class="trayecto">
+      <h2>Trayecto a la Escuela</h2>
+      <div class="carrusel">
+        <button onclick="anterior()">Anterior</button>
+        <div class="foto-trayecto">
+          <p>Salgo de mi casa </p>
+           <img src="recursos/fotos/trayecto1.png">
+        </div>
+        <div class="foto-trayecto">
+          <p>Mitad De camino</p>
+          <img src="recursos/fotos/trayecto2.png">
+        </div>
+        <div class="foto-trayecto">
+          <p>Llegué a la escuela</p>
+          <img src="recursos/fotos/trayecto3.png">
+        </div>
+        <div class="foto-trayecto">
+          <p>Volviendo devuelta a casa</p>
+          <img src="recursos/fotos/trayecto4.png">
+        </div>
+        <div class="foto-trayecto">
+          <p>Llegando a casa</p>
+          <img src="recursos/fotos/trayecto5.png">
+        </div> 
+        <button onclick="siguiente()">Siguiente</button>
+      </div> 
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
