@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agustín Santos</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Agustín Santos</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Mi nombre es Agustín Gabriel Santos. Tengo 18 años y disfruté mucho de mi tiempo en el secundario. Lo que más me apasiona es aprender cosas nuevas y puede que sea por eso que hago tantas cosas. 
+        </p>
+        <p>
+          Navego, estudio piano en el Conservatorio de Música, participo de ensambles, orquesta escuela y el coro juvenil de la escuela además de actuar, bailar y cantar. Participé numerosas veces del modelo de Naciones Unidas, de donde salen mis mejores amigos del secundario, y otros proyectos de debate como el Concejo Deliberante Joven. 
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+ 
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Nikolai Kapustin, (recomiendo Rapsodia Concertante op25, la versión Kapustin toca Kapustin. )</li>
+        <li>Carlos Guastavino, (recomiendo, Anhelo y Gato) </li>
+        <li>Conociendo Rusia, (especialmente el álbum Cabildo y Juramento) </li>
+        <li>Gorillaz (el último álbum es muy bueno y recomiendo The Now Now también)</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series que he mirado</h2>
+      <ol>
+        <li>Inception </li>
+        <li>Andor </li>
+        <li>El gato con botas 2, fuera de joda es demasiado buena </li>
+        <li>Jojo's Bizzare Adventure </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>El jardin es una etapa dificil de recordar. Lo que más me impactó de ese momento fue cambiar 3 veces de jardín, forzandome a adaptarme a lugares nuevos cada vez. Es una etapa linda que se disfruta sin importar lo que pase.  </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>El primario es un momento que te queda para siempre, cada año es distinto a medida que uno crece. Lo más destacable fue la pandemia. Terminar el primario encerrado en casa es una experiencia irreplicable. El efecto de ese año fue en cierto sentido potenciar esas inseguridades típicas de los 13 años, cosa que fue difícil superar.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+  
+  <div id="ciclo" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <p>Mi paso por ciclo me dejó un sentimiento que no volví a sentir. Cursar a la tarde era algo que al principio parecía malo, pero en retrospectiva pienso que me hizo mucho bien. El ambiente era tranquilo y sentí mucho compañerismo en esos años.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo1.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>El secundario es una etapa de descubrimiento. Se solidifica lo que uno es y también siento que se asentaron las bases de lo que me gusta hacer. Los amigos formados son para toda la vida, y las experiencias vividas son verdaderamente inolvidables. Contrasta mucho este último año, lleno de juntadas y compañerismo, con el aislamiento de la pandemia.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria01.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Que las cosas hay que aprovecharlas cuando están. No perder tiempo no es tratar de hacer todo, sino vivir ahora estando presente.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Realmente aprovechen los momentos. Estudiar te sirve para toda la vida, pero las juntadas y las risas también.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Compartir las mañanas con amigos y las partidas de truco.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Seguramente siga estudiando, no por atrasarme con la carrera, sino porque me encanta. Ojalá tener trabajo y casa</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás satisfecho con la Escuela? ¿Conseguiste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Quedo satisfecho con el camino recorrido, aprendí un montón durante estos años y creo que eso es de lo más valioso que nos puede dar la escuela.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuál es la mayor virtud del grupo?</button>
+        <div class="acordeon-contenido">
+          <p>Nunca hubo peleas y quilombos grandes que hicieran que la convivencia fuera incómoda o tensa. No nos llevamos todos con todos, pero supimos convivir.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estoy orgulloso de mi trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Definitivamente sí. Siempre puedo pensar que podría haber hecho más cosas, pero es un pensamiento irreal, creo que hice más que suficiente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="momentos">
+            <h2>Recorrido a la escuela</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/momentos01.jpg" alt="Momento 1">
+                <div class="caption">
+                    <h3>Saliendo</h3>
+                    <p></p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos2.jpg" alt="Momento 2">
+                <div class="caption">
+                    <h3>Llegando</h3>
+                    <p></p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos3.jpg" alt="Momento 3">
+                <div class="caption">
+                    <h3>Siempre acompañado</h3>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos04.jpg" alt="Momento 4">
+                <div class="caption">
+                    <h3>Terminan las clases</h3>
+                    <p></p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos5.jpg" alt="Momento 5">
+                <div class="caption">
+                    <h3>Final del día</h3>
+                    <p></p>
+                  </div>
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>    
+
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
