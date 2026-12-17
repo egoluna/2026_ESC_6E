@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego Perez</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/FotoPerfil.png" alt="Perez Diego" class="foto-perfil" />
+      <h1>Diego Perez</h1>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>Mi nombre es Diego Pérez, nací el 5 de septiembre de 2008 y soy de Bahía Blanca, provincia de Buenos Aires, Argentina. Me interesan mucho la tecnología, la programación y los videojuegos, ya que disfruto aprender sobre computadoras y descubrir cómo funcionan las cosas. <br> También me gusta el cine y las series, especialmente aquellas que tienen buenas historias y personajes interesantes. Me considero una persona curiosa, perseverante y con ganas de seguir aprendiendo, mejorar mis conocimientos y enfrentar nuevos desafíos.</p>
+      </div>
+      <img src="recursos/fotos/Familia.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho:</h2>
+      <ol>
+        <li>My way (Frank Sinatra)</li>
+        <li>Para no verte más (La mosca)</li>
+        <li>Let it happen (Tame impala)</li>
+        <li>El Viejo (La vela puerca)</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado:</h2>
+      <ol>
+        <li>Better Call Saul</li>
+        <li>Breaking Bad</li>
+        <li>Fallout</li>
+        <li>Invincible</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/Anécdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'CicloBasico')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'CicloSuperior')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Mi paso por el jardín fue una de las primeras etapas de mi vida escolar. Aunque quizás no recuerde muchas cosas, fue un momento en el que empecé a conocer a otras personas, hacer mis primeros amigos y acostumbrarme a compartir actividades con compañeros. Entre juegos, dibujos y momentos divertidos, fui dando mis primeros pasos en la escuela. Sin duda, fue una etapa llena de descubrimientos y aprendizajes.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>La primaria fue una etapa llena de aprendizajes y momentos que seguramente voy a recordar. Durante esos años fui creciendo, conociendo nuevos compañeros y formando amistades. También aprendí muchas cosas, tanto en lo escolar como en lo personal. Hubo momentos de diversión, recreos, trabajos en grupo y algunas dificultades que tuvimos que superar. Fue una etapa importante que me permitió crecer y prepararme para lo que venía después.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Primaria6.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Básico -->
+  <div id="CicloBasico" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <p>El Ciclo Básico fue una etapa de muchos cambios, ya que significó pasar de la primaria a la secundaria y empezar a tener nuevas responsabilidades. Durante estos tres años conocí nuevos compañeros, materias y profesores, y poco a poco me fui acostumbrando a esta nueva forma de estudiar. También fue un tiempo para formar amistades, compartir momentos y empezar a descubrir qué cosas me gustaban. Aunque al principio todo podía parecer diferente, con el tiempo se convirtió en una etapa más de mi crecimiento.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/CicloBásico.jpeg" alt="Foto Ciclo Básico">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Superior -->
+  <div id="CicloSuperior" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>El Ciclo Superior fue una etapa muy importante, porque fueron mis últimos tres años de secundaria en la Escuela Superior de Comercio, con orientación en Informática. Durante este tiempo aprendí nuevos contenidos, especialmente relacionados con la tecnología y la programación, y también tuve que enfrentar desafíos y mayores responsabilidades. Compartí muchas experiencias con mis compañeros, entre trabajos prácticos, evaluaciones, proyectos y momentos de diversión. Hoy, al terminar esta etapa, me llevo muchos aprendizajes, amistades y recuerdos. Es una mezcla de alegría por haber llegado hasta acá y nostalgia por dejar atrás tantos años de escuela.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/CicloSuperior.jpeg" alt="Foto Ciclo Superior">
+    </div>
+  </div>
+</section>
+
+  <section class="momentos">
+    <h2>Mi recorrido...</h2>
+    <div class="carousel-fade">
+        <div class="slide active">
+          <img src="recursos/fotos/Foto1Casa.png" alt="Momento 1">
+        </div>
+
+      <div class="slide">
+          <img src="recursos/fotos/Foto2.png" alt="Momento 2">
+      </div>
+
+      <div class="slide">
+        <img src="recursos/fotos/Foto3.png" alt="Momento 3">
+      </div>
+
+      <div class="slide">
+        <img src="recursos/fotos/Foto4.png" alt="Momento 4">
+      </div>
+                  
+      <div class="slide">
+        <img src="recursos/fotos/Foto5.png" alt="Momento 5">
+      </div>
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+    </div>
+  </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que, más allá de las materias y las notas, la escuela también se trata de compartir momentos, conocer personas y disfrutar el tiempo con los demás. También aprendí a tener más paciencia y a no rendirme cuando algo cuesta.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten cada etapa, que aprovechen el tiempo con sus compañeros y que no se hagan tanto problema por las cosas. Que estudien, obviamente, pero que también se diviertan en el proceso y creen buenos recuerdos.</p>
+        </div>
+  
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar principalmente a mis compañeros, las risas, los recreos, las charlas, los partidos de truco y todas esas pequeñas costumbres de todos los días que quizás parecen algo que siempre va a estar, pero que después se terminan extrañando.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>En 10 años me veo trabajando de algo que me guste y que me permita seguir creciendo, tanto personal como (espero) profesionalmente. También me imagino manteniendo algunas de mis actividades actuales, como ir al gimnasio y dedicarle tiempo a pasatiempos que disfrute, como puede ser jugar al fútbol.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás satisfecho con la escuela? ¿Conseguiste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>La escuela cumplió en parte mis expectativas, aunque considero que hubo cosas que se podrían haber hecho mejor. A pesar de eso, creo que conseguí bastante de lo que esperaba cuando empecé, ya que pude aprender de distintos campos de la informática y conocer temas que antes no sabía. También me llevo experiencias, amistades y conocimientos que seguramente me van a servir en el futuro.</p>
+        </div>
+
+        <button class="acordeon-btn">Virtudes del grupo</button>
+        <div class="acordeon-contenido">
+          <p>El grupo me resultó bastante tranquilo, colaborativo y gracioso. Considero que una de sus mayores virtudes fue que, en general, pudimos compartir buenos momentos y ayudarnos cuando era necesario. Aunque, como pasa en casi todos los grupos, estábamos un poco divididos en pequeños grupos de amigos, eso no impidió que pudiéramos respetarnos, convivir y disfrutar esta etapa</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Yo creo que mi trayectoria fue satisfactoria y estoy contento con el camino que recorrí durante estos años. Me llevo muchos recuerdos, los amigos que hice, las cosas que aprendí y las distintas experiencias que me ayudaron a crecer. Obviamente, hubo momentos buenos y otros no tanto, pero considero que todos formaron parte de esta etapa y me dejaron alguna enseñanza.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
