@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luciano Collado</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/collado.png" alt="Luciano Collado" class="foto-perfil" />
+      <h1>Luciano Collado</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Hola, mi nombre es Luciano Collado, me dicen lucho. Nací el 11 de julio de 2008 en Bahía Blanca. Me gusta mucho entrenar e ir al gimnasio, jugar y mirar fútbol, escuchar música, ver películas y series, y pasar tiempo con mi familia y con mis amigos. También tengo 3 gatos y 2 perros a los cuales quiero mucho. 
+        </p>
+        <p>
+        Me gustan los desafios, aprender sobre lo que me interesa y me considero alguien con constancia aunque pienso que deberia mejorar mi organizacion. Pienso estudiar ingeniería en sistemas en la uns porque me parece interesante y porque me pareció que me puede ser muy útil en el futuro. </p>
+      </div>
+      
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Do i wanna know </li>
+        <li>Let it happen</li>
+        <li> Take on me </li>
+        <li> I wanna be yours</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> Dexter</li>
+        <li> The mentalist </li>
+        <li> You </li>
+        <li> Guerra Mundial Z</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+      <br>
+      <img src="recursos/fotos/anecdota.jpeg" alt="Festejo despues de ganarle a inglaterra." class="imagen-lateral" />
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclobasico')">Ciclo basico</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'ciclosuperior')">Ciclo superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+        <h3>Etapa: Jardín</h3>
+        <p>Fui al jardín 936, un lugar en el que la pasé muy bien, me divertía mucho pasando tiempo y jugando con amigos de ese momento. Fue una etapa en la que aprendí los números, a leer, a escribir un poco y tengo muy lindos recuerdos.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín">
+        </div>
+      </div>
+
+      <!-- Contenido Primaria -->
+      <div id="primaria" class="tab-content">
+        <h3>Etapa: Primaria</h3>
+        <p>Hice la primaria en la escuela 7, en donde aprendí cosas que me sirvieron para la secundaria, tenía buenos compañeros, la pasaba muy bien y donde conocí a amigos con los que me sigo tratando. Aprendí un montón. Lo único malo de esta etapa fue la pandemia en 6to año, ya que estaba la cuarentena, las clases eran virtuales y tuve covid, pero sin síntomas por suerte.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+          <img src="recursos/fotos/primaria02.jpg" alt="Foto Primaria">
+        </div>
+      </div>
+
+      <!-- Contenido Ciclo Básico -->
+      <div id="ciclobasico" class="tab-content">
+        <h3>Etapa: Ciclo básico</h3>
+        <p>Estudié en el ciclo básico común de acá que esta en la calle 11 de abril y fue una experiencia bastante buena. Hice muy buenos amigos con los que me sigo tratando y la pasé muy bien. Aprendí un montón y lo que aprendí en estos años me terminó sirviendo un montón en la orientación de informatica en la que estoy.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/ciclobasico.jpeg" alt="Foto Ciclo basico primer año">
+        </div>
+      </div>
+
+      <!-- Contenido Ciclo Superior -->
+      <div id="ciclosuperior" class="tab-content">
+        <h3>Etapa: Ciclo Superior</h3>
+        <p>En la cuarta etapa la pasé muy bien, la verdad un muy lindo grupo. Tengo muy lindos recuerdos entre ellos el viaje de egresados, las juntadas, los turnos de fútbol, educación física, los mates, las partidas de truco, etc. Aprendí un montón también y me va a servir para la carrera que elegi en la uns.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/ciclosuperior.jpeg" alt="Foto ciclo superior deportes">
+          <img src="recursos/fotos/ciclosuperior 02.jpeg" alt="Foto ciclo superior turros">
+        </div>
+      </div>
+    </section>
+</section>
+ <section class="recorrido">
+  <h2>Mi recorrido...</h2>
+
+  <div id="carouselRecorrido" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="recursos/fotos/foto1recorrido.jpeg" class="d-block w-100" alt="Parada de colectivo en frente de casa">
+      </div>
+      <div class="carousel-item">
+        <img src="recursos/fotos/foto2recorrido.jpeg" class="d-block w-100" alt="Biblioteca, siempre la veo en la ida">
+      </div>
+      <div class="carousel-item">
+        <img src="recursos/fotos/foto3recorrido.jpeg" class="d-block w-100" alt="Calle por la que paso siempre">
+      </div>
+      <div class="carousel-item">
+        <img src="recursos/fotos/foto5recorrido.jpeg" class="d-block w-100" alt="La escuela">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecorrido" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselRecorrido" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+
+    <section class="preguntas">
+      <h2>Respuesas </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Con respecto a la informatica, este año aprendí Modelo Entidad-Relación, a hacer páginas mucho mejor y a defenderme con los lenguajes java, js, html y css.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>El consejo que les daría a los que vienen es que se organicen, estudien y disfruten.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar el grupo y los momentos en las horas libres de truco y mate, aunque creo que con varios de mis compañeros me voy a seguir juntando.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Como te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>En 10 años me veo ya recibido de Ingeniería en Sistemas y trabajando de eso. También me veo estable mentalmente, bastante entrenado con el tema del gimnasio y viviendo en un departamento propio, espero.</p>
+        </div>
+      
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Muy satisfecho, la pasé muy lindo y aprendí mucho.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Conseguiste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Yo realmente conseguí lo que esperaba, que era aprender y pasarla bien. Hice muy buenos amigos y tengo muy lindos recuerdos</p>
+        </div>
+
+        <button class="acordeon-btn">Virtudes del grupo</button>
+        <div class="acordeon-contenido">
+          <p>Lo mejor del curso es la buena onda y el compañerismo que hay ya que siempre nos llevamos bien, nos ayudamos entre nosotros cuando hizo falta, nos reimos mucho en las juntadas y en las horas libres y me llevo muy lindos recuerdos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Me siento conforme con mi trayectoria por la escuela, creo que estuve bastante bien, que aprendi, estudie y que no me organize mal.</p>
+        </div>
+      </div>
+    </section>
+
+  
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous" defer></script>
+  <script src="script.js"></script>
+   
+</body>
+</html>

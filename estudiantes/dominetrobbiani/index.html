@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luciano Domine Trobbiani</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Luciano Domine Trobbiani" class="foto-perfil" />
+      <h1>Luciano Domine Trobbiani</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+         Me presento, me llamo Luciano, soy alguien que le interesa mucho la electronica asi como tambien la mecanica y lo que ello conlleva, por lo mismo soy alguien que le gusta estar constantemente aprendiendo cosas que me interesen y llevandolas a la practicas para corroborar que lo aprendido es correcto y que funciona, me considero alguien que le gusta mucho la tecnologia y todo lo que da a lugar.
+        <p>
+          Tambien disfruto de correr en simuladores y buscar constantemente mi limite asi como tambien el limite de los vehiculos que pruebo, para asi poder mejorar mis tiempos y poder ser algo mas competitivo. Tambien me gusta analizar mis telemetrias para asi poder ajustar los vehiculos para aprovechar el 100% de los mismos.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Mis peliculas que he mirado</h2>
+      <ol>
+        <li>Need For Speed</li>
+        <li>Gran Turismo</li>
+        <li>Born to Race</li>
+        <li>Rapido y Furioso: Reto Tokyo</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/Anecdota.m4a" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloB')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloS')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Quizas una de la etapas a las que menos relevancia se le da, pese a ser el punto de inicio.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín" style="max-width: 600px;">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Fue una etapa muy importante pese a verse intervenida por la pandemia.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria" style="max-width: 600px;">
+    </div>
+  </div>
+
+  <div id="cicloB" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <p>Fue una etapa muy importante y que dio inicio a la etapa de secundaria.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/cicloB01.jpg" alt="Foto Ciclo Básico" style="max-width: 600px;">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="cicloS" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>Fue y es una de las etapas mas interesante e importantes tanto en lo academico como en lo social dadas las amistades que se generaron y las situaciones vividas.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/cicloS01.jpg" alt="Foto Ciclo Superior" style="max-width: 600px;">
+    </div>
+  </div>
+</section>
+
+
+<section class="momentos">
+            <h2>Mi recorrido</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/foto1.jpg" alt="Foto 1">
+                
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/foto2.jpg" alt="Foto 2">
+              </div>
+
+              <div class="slide">
+                <img src="recursos/fotos/foto3.jpg" alt="Foto 3">
+              </div>
+
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+</section>
+
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste en estos años?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que trabajar con amigos es más divertido y eficaz.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que elijan una orientación que les guste y les motive a aprender.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Quizas las horas libres y por ende las partidas de truco o las charlas que se daban en esos momentos libres.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a recordar más?</button>
+        <div class="acordeon-contenido">
+          <p>Probablemente los momentos con amigos y las situaciones vividas.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Como te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Dentro de 10 años me veo desempeñando alguna actividad ya sea en el campo de la electronica o en el campo de la mecanica, los cuales son mis principales intereses.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
